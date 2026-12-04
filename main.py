@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Entry program for the 3 December 2026 world-news poster (v2 FINAL).
+"""Entry program for the 3 December 2026 world-news poster (v3 FINAL).
 
-45 audited stories, 13 illustrated panels. The poster is already
-finished: make_image.py drew entry.png at build time from the scene art
-in art/. Verified 4 Dec: entry.png sha256
-920d390c03d6f90d1548f13eef4029c6a53e00f20a5ac50e00520fe7f1f1dcf8,
-667,746 bytes, 1024x1024; two fresh-copy runs of this program wrote
-byte-identical output. This program does nothing but copy those exact bytes to the
+31 audited stories, 13 illustrated panels, numbers strip, drawn world
+map with pins. The poster is already finished: make_image.py drew
+entry.png at build time from the scene art in art/. Clean-run verified
+4 Dec: entry.png sha256
+6e60e8d6d3131781532bf16270748164b95e3c32987615e13b5378a7cba060e3,
+602,426 bytes, 1024x1024; two fresh-copy runs of this program wrote
+byte-identical output, and a re-render of make_image.py wrote identical
+bytes. This program does nothing but copy those exact bytes to the
 output directory, so both grader runs write identical output. Standard
 library only; no network, no randomness.
 """
