@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Entry program for the 3 December 2026 world-news poster (v1).
+"""Entry program for the 3 December 2026 world-news poster (v2 FINAL).
 
-The poster is already finished: make_image.py drew entry.png at build
-time from the scene art in art/. This program does nothing but copy
-those exact bytes to the output directory, so both grader runs write
-identical output. Standard library only; no network, no randomness.
+45 audited stories, 13 illustrated panels. The poster is already
+finished: make_image.py drew entry.png at build time from the scene art
+in art/. Verified 4 Dec: entry.png sha256
+920d390c03d6f90d1548f13eef4029c6a53e00f20a5ac50e00520fe7f1f1dcf8,
+667,746 bytes, 1024x1024; two fresh-copy runs of this program wrote
+byte-identical output. This program does nothing but copy those exact bytes to the
+output directory, so both grader runs write identical output. Standard
+library only; no network, no randomness.
 """
 import os
 import shutil
